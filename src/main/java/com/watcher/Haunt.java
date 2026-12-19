@@ -538,7 +538,7 @@ public final class Haunt {
 
     private static void endEpisode() {
         MinecraftClient mc = MinecraftClient.getInstance();
-        if (ep == EP_STORM && mc.world != null) mc.world.setTimeOfDay(stormSaved + epTicks);
+        if (ep == EP_STORM && mc.world != null) mc.world.setTime(mc.world.getTime(), stormSaved + epTicks, true);
         if (ep == EP_WINDOW) windowShake(mc, false);
         ep = EP_NONE;
         epTicks = 0;
@@ -601,7 +601,7 @@ public final class Haunt {
                 swayAmp = 1f;
                 break;
             case EP_STORM:
-                w.setTimeOfDay(18000);
+                w.setTime(w.getTime(), 18000L, false);
                 w.setRainGradient(1f);
                 w.setThunderGradient(1f);
                 if (epTicks % 45 == 10) { flashWhite = 5; Fx.head("entity.lightning_bolt.thunder", 0.8f, 0.6f); }
