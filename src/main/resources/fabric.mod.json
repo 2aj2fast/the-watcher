@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "thewatcher",
+  "version": "${version}",
+  "name": "The Watcher",
+  "description": "Something is standing behind you. Analog-horror mod with a trauma system and a Breaking Point.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.watcher.WatcherMain"],
+    "client": ["com.watcher.WatcherClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
